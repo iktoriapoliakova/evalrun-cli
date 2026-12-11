@@ -8,4 +8,4 @@ python -m evalrun.cli cases.ini --scorer exact --db evalruns.sqlite3
 
 Case sections need `prompt`, `expected`, and an optional `stub` reply. Use `--quiet` to suppress per-case output.
 
-The command exits 0 when all cases pass and 1 when any case fails. Run the test suite with `python -m unittest discover -s tests`.
+The command exits 0 when all cases pass and 1 when any case fails. Exit status 2 means the case file could not be loaded. Run the test suite with `python -m unittest discover -s tests`.
